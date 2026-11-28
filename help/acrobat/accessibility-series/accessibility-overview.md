@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # 액세서빌러티 시리즈 개요
 
-액세스 가능한 PDF 파일을 만드는 방법에 대해 모두 알아보십시오. Tutorials은 태그 지정의 기본 사항부터 폼 작업까지 다양한 작업을 제공합니다. 이제 이 시리즈를 Experience League에서 [과정 형식](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials)으로 사용할 수 있습니다.
+액세스 가능한 PDF 파일을 만드는 방법에 대해 모두 알아보십시오. Tutorials은 태그 지정의 기본 사항부터 폼 작업까지 다양한 작업을 제공합니다. 이제 이 시리즈를 Experience League에서 [과정 형식](https://experienceleague.adobe.com/ko/courses/acr-pdf-accessibility-essentials)으로 사용할 수 있습니다.
 
 ## 새로운 기능
 
