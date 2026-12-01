@@ -26,11 +26,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: 16e9e75c155262868c06ed67573c26b6cd3e30e1
 workflow-type: tm+mt
-source-wordcount: 901
-ht-degree: 2%
-
+source-wordcount: '901'
+ht-degree: 4%
 ---
-
 # Acrobat 튜토리얼
 
 Adobe Document Cloud 솔루션인 Adobe Acrobat은 PDF을 변환, 편집, 공유 및 서명하여 비즈니스를 지속적으로 움직이는 데 도움이 됩니다. Adobe Acrobat에서 초보자와 고급 사용자를 모두 빠르게 최신 상태로 만들 수 있는 다양한 학습 환경을 살펴보세요.
@@ -157,7 +155,7 @@ Adobe Document Cloud 솔루션인 Adobe Acrobat은 PDF을 변환, 편집, 공유
                     <p class="headline is-size-6 has-text-weight-bold">
                         Acrobat Studio의 <a href="https://experienceleague.adobe.com/ko/docs/document-cloud-learn/acrobat-learning/analyzer/analyzer-overview" target="_self" rel="referrer" title="시작하기">분석기</a>
                     </p>
-                    <p class="is-size-6">Acrobat Studio의 Analyzer를 사용하여 대량의 문서에서 구조화된 인용 데이터를 가져오는 방법을 알아보십시오</p>
+                    <p class="is-size-6">Acrobat Studio의 Analyzer를 통해 대량의 문서에서 구조화되고 인용을 포함한 데이터를 가져오는 방법을 알아보세요.</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/ko/docs/document-cloud-learn/acrobat-learning/analyzer/analyzer-overview" target="_self" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">살펴보기</span>
